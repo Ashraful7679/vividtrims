@@ -1,0 +1,103 @@
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.header h1 {
+    font-size: 3rem;
+    color: var(--color-primary);
+    margin-bottom: 1rem;
+}
+
+.header p {
+    color: var(--color-text-muted);
+    font-size: 1.2rem;
+}
+
+.content {
+    display: flex;
+    gap: 4rem;
+}
+
+.info {
+    flex: 1;
+}
+
+.infoBlock {
+    margin-bottom: 2rem;
+}
+
+.infoBlock h2 {
+    font-size: 1.5rem;
+    color: var(--color-secondary);
+    margin-bottom: 0.5rem;
+}
+
+.infoBlock p {
+    color: #555;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.infoBlock a {
+    color: var(--color-text-main);
+    text-decoration: underline;
+}
+
+.infoBlock a:hover {
+    color: var(--color-primary);
+}
+
+.mapContainer {
+    margin-top: 2rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.formWrapper {
+    flex: 1;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 4rem 1rem;
+    }
+
+    .header h1 {
+        font-size: 2rem;
+    }
+
+    .header p {
+        font-size: 1rem;
+    }
+
+    .content {
+        flex-direction: column;
+        gap: 3rem;
+    }
+
+    .infoBlock h2 {
+        font-size: 1.25rem;
+    }
+
+    .infoBlock p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .header h1 {
+        font-size: 1.75rem;
+    }
+
+    .content {
+        gap: 2rem;
+    }
+}
